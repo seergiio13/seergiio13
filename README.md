@@ -1,9 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2a4a,100:1b75bc&height=180&section=header&text=Sergio%20Infantes%20Ramos&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Redes%20%C2%B7%20Sistemas%20%C2%B7%20Automatizaci%C3%B3n&descSize=18&descAlignY=58" width="100%" alt="Sergio Infantes Ramos" />
+<img src="./banner.png" width="100%" alt="Sergio Infantes Ramos · Redes, sistemas y ciberseguridad" />
 
 <p align="center">
-  <a href="https://seergiio13.github.io"><img src="https://img.shields.io/badge/Portfolio-0B2A4A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sergioinfantesramos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:sergioinfaram@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://seergiio13.github.io"><img src="https://img.shields.io/badge/Portfolio-FC002B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sergioinfantesramos/"><img src="https://img.shields.io/badge/LinkedIn-242525?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sergioinfaram@gmail.com"><img src="https://img.shields.io/badge/Email-242525?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ## Sobre mí
@@ -13,7 +13,6 @@ Estudiante de **1º de Administración de Sistemas Informáticos en Red (ASIR) D
 - 🌐 Diseño, configuro y documento redes completas en Cisco Packet Tracer
 - 🐧 Uso Linux a diario con Parrot OS y automatizo tareas con Bash
 - 🛡️ Me interesa la seguridad de redes: segmentación, ACLs, autenticación RADIUS y SSH
-- 🔎 **Busco empresa para mis prácticas DUAL** en sistemas, redes o soporte técnico
 
 ## Proyectos destacados
 
@@ -61,5 +60,3 @@ Estudiante de **1º de Administración de Sistemas Informáticos en Red (ASIR) D
 - 📚 Terminando el primer curso de ASIR
 - 🛠️ Construyendo una herramienta de administración de sistemas en Python
 - 🎯 Profundizando en Cisco IOS y en servidores Linux
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b75bc,100:0b2a4a&height=100&section=footer" width="100%" alt="" />
