@@ -1,9 +1,8 @@
 <img src="./banner.png" width="100%" alt="Sergio Infantes Ramos · Redes, sistemas y ciberseguridad" />
 
 <p align="center">
-  <a href="https://seergiio13.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sergioinfantesramos/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:sergioinfaram@gmail.com"><b>sergioinfaram@gmail.com</b></a>
+  <a href="https://seergiio13.github.io"><img src="https://img.shields.io/badge/Portfolio-0B2A4A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sergioinfantesramos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
 ## Sobre mí
